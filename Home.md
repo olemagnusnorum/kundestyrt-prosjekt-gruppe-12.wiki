@@ -1,1 +1,2 @@
-Welcome to the kundestyrt-prosjekt-gruppe-12 wiki!
+### Wiki pages:
+- [[Git-conventions|Git-konvensjoner]]
